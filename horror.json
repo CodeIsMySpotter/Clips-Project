@@ -1,0 +1,128 @@
+{
+  "horror": {
+    "label": "Horror",
+    "next": {
+      "attribute": "horror-theme",
+      "question": "Vampires or Zombies?",
+      "options": {
+        "zombies": {
+          "label": "Zombies",
+          "recommendation": {
+            "id": "the-walking-dead",
+            "title": "The Walking Dead"
+          }
+        },
+        "vampires": {
+          "label": "Vampires",
+          "next": {
+            "attribute": "age-group",
+            "question": "How old are you?",
+            "options": {
+              "under-16": {
+                "label": "<16",
+                "recommendation": {
+                  "id": "the-vampire-diaries",
+                  "title": "The Vampire Diaries"
+                }
+              },
+              "over-16": {
+                "label": ">16",
+                "next": {
+                  "attribute": "content-rating",
+                  "question": "SFW or NSFW?",
+                  "options": {
+                    "sfw": {
+                      "label": "SFW",
+                      "next": {
+                        "attribute": "seen-buffy",
+                        "question": "Seen Buffy?",
+                        "options": {
+                          "nope": {
+                            "label": "Nope",
+                            "recommendation": {
+                              "id": "buffy-the-vampire-slayer",
+                              "title": "Buffy the Vampire Slayer"
+                            }
+                          },
+                          "yep": {
+                            "label": "Yep",
+                            "recommendation": {
+                              "id": "angel",
+                              "title": "Angel"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "nsfw": {
+                      "label": "NSFW",
+                      "next": {
+                        "attribute": "origin",
+                        "question": "British or American?",
+                        "options": {
+                          "uk": {
+                            "label": "UK",
+                            "recommendation": {
+                              "id": "being-human",
+                              "title": "Being Human"
+                            }
+                          },
+                          "usa": {
+                            "label": "USA",
+                            "recommendation": {
+                              "id": "true-blood",
+                              "title": "True Blood"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "neither": {
+          "label": "Neither",
+          "next": {
+            "attribute": "likes-anthologies",
+            "question": "Like anthologies?",
+            "options": {
+              "nope": {
+                "label": "Nope",
+                "recommendation": {
+                  "id": "charmed",
+                  "title": "Charmed"
+                }
+              },
+              "yep": {
+                "label": "Yep",
+                "next": {
+                  "attribute": "anthology-style",
+                  "question": "Psychological or Gory?",
+                  "options": {
+                    "psycho": {
+                      "label": "Psycho",
+                      "recommendation": {
+                        "id": "the-twilight-zone",
+                        "title": "The Twilight Zone"
+                      }
+                    },
+                    "gory": {
+                      "label": "Gory",
+                      "recommendation": {
+                        "id": "tales-from-the-crypt",
+                        "title": "Tales from the Crypt"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

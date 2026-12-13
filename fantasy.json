@@ -1,0 +1,153 @@
+{
+  "fantasy": {
+    "label": "Fantasy",
+    "next": {
+      "attribute": "fantasy-setting",
+      "question": "Urban or Period?",
+      "options": {
+        "urban": {
+          "label": "Urban",
+          "next": {
+            "attribute": "likes-superheroes",
+            "question": "Like Superheroes?",
+            "options": {
+              "nope": {
+                "label": "Nope",
+                "next": {
+                  "attribute": "likes-mythology",
+                  "question": "How about Mythology?",
+                  "options": {
+                    "nope": {
+                      "label": "Nope",
+                      "recommendation": {
+                        "id": "the-dresden-files",
+                        "title": "The Dresden Files"
+                      }
+                    },
+                    "yep": {
+                      "label": "Yep",
+                      "recommendation": {
+                        "id": "highlander",
+                        "title": "Highlander"
+                      }
+                    }
+                  }
+                }
+              },
+              "yep": {
+                "label": "Yep",
+                "next": {
+                  "attribute": "format",
+                  "question": "Animated or Live Action?",
+                  "options": {
+                    "live": {
+                      "label": "Live",
+                      "recommendation": {
+                        "id": "smallville",
+                        "title": "Smallville"
+                      }
+                    },
+                    "toons": {
+                      "label": "Toons",
+                      "recommendation": {
+                        "id": "the-tick",
+                        "title": "The Tick"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "period": {
+          "label": "Period",
+          "next": {
+            "attribute": "period-theme",
+            "question": "Myths or Legends?",
+            "options": {
+              "myths": {
+                "label": "Myths",
+                "next": {
+                  "attribute": "character-preference",
+                  "question": "Buff Dudes or Hot Girls?",
+                  "options": {
+                    "dudes": {
+                      "label": "Dudes",
+                      "recommendation": {
+                        "id": "hercules",
+                        "title": "Hercules: The Legendary Journeys"
+                      }
+                    },
+                    "ladies": {
+                      "label": "Ladies",
+                      "recommendation": {
+                        "id": "xena",
+                        "title": "Xena: Warrior Princess"
+                      }
+                    }
+                  }
+                }
+              },
+              "legends": {
+                "label": "Legends",
+                "next": {
+                  "attribute": "format",
+                  "question": "Animated or Live Action?",
+                  "options": {
+                    "live": {
+                      "label": "Live",
+                      "next": {
+                        "attribute": "likes-nudity",
+                        "question": "Like lots of nudity?",
+                        "options": {
+                          "yep": {
+                            "label": "Yep",
+                            "recommendation": {
+                              "id": "spartacus",
+                              "title": "Spartacus"
+                            }
+                          },
+                          "nope": {
+                            "label": "Nope",
+                            "recommendation": {
+                              "id": "legend-of-the-seeker",
+                              "title": "Legend of the Seeker"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "toons": {
+                      "label": "Toons",
+                      "next": {
+                        "attribute": "has-gameboy",
+                        "question": "Do you have a Gameboy?",
+                        "options": {
+                          "nope": {
+                            "label": "Nope",
+                            "recommendation": {
+                              "id": "avatar-the-last-airbender",
+                              "title": "Avatar: The Last Airbender"
+                            }
+                          },
+                          "yep": {
+                            "label": "Yep",
+                            "recommendation": {
+                              "id": "pokemon",
+                              "title": "Pokémon"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,532 @@
+{
+  "fantasy-setting": {
+    "id": "fantasy-setting",
+    "attribute": "fantasy-setting",
+    "text": "Urban or Period?",
+    "options": [
+      {
+        "value": "urban",
+        "label": "Urban"
+      },
+      {
+        "value": "period",
+        "label": "Period"
+      }
+    ],
+    "source_qid": "fantasy-root",
+    "priority": 10
+  },
+  "likes-superheroes": {
+    "id": "likes-superheroes",
+    "attribute": "likes-superheroes",
+    "text": "Like Superheroes?",
+    "options": [
+      {
+        "value": "nope",
+        "label": "Nope"
+      },
+      {
+        "value": "yep",
+        "label": "Yep"
+      }
+    ],
+    "source_qid": "fantasy-urban",
+    "priority": 4
+  },
+  "likes-mythology": {
+    "id": "likes-mythology",
+    "attribute": "likes-mythology",
+    "text": "How about Mythology?",
+    "options": [
+      {
+        "value": "nope",
+        "label": "Nope"
+      },
+      {
+        "value": "yep",
+        "label": "Yep"
+      }
+    ],
+    "source_qid": "fantasy-urban-nope",
+    "priority": 2
+  },
+  "format": {
+    "id": "format",
+    "attribute": "format",
+    "text": "Animated or Live Action?",
+    "options": [
+      {
+        "value": "live",
+        "label": "Live"
+      },
+      {
+        "value": "toons",
+        "label": "Toons"
+      }
+    ],
+    "source_qid": "fantasy-urban-yep",
+    "priority": 8
+  },
+  "period-theme": {
+    "id": "period-theme",
+    "attribute": "period-theme",
+    "text": "Myths or Legends?",
+    "options": [
+      {
+        "value": "myths",
+        "label": "Myths"
+      },
+      {
+        "value": "legends",
+        "label": "Legends"
+      }
+    ],
+    "source_qid": "fantasy-period",
+    "priority": 6
+  },
+  "character-preference": {
+    "id": "character-preference",
+    "attribute": "character-preference",
+    "text": "Buff Dudes or Hot Girls?",
+    "options": [
+      {
+        "value": "dudes",
+        "label": "Dudes"
+      },
+      {
+        "value": "ladies",
+        "label": "Ladies"
+      }
+    ],
+    "source_qid": "fantasy-period-myths",
+    "priority": 2
+  },
+  "likes-nudity": {
+    "id": "likes-nudity",
+    "attribute": "likes-nudity",
+    "text": "Like lots of nudity?",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ],
+    "source_qid": "fantasy-period-legends-live",
+    "priority": 2
+  },
+  "has-gameboy": {
+    "id": "has-gameboy",
+    "attribute": "has-gameboy",
+    "text": "Do you have a Gameboy?",
+    "options": [
+      {
+        "value": "nope",
+        "label": "Nope"
+      },
+      {
+        "value": "yep",
+        "label": "Yep"
+      }
+    ],
+    "source_qid": "fantasy-period-legends-toons",
+    "priority": 2
+  },
+  "likes-anthologies": {
+    "id": "likes-anthologies",
+    "attribute": "likes-anthologies",
+    "text": "Like anthologies?",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ],
+    "source_qid": "scifi-root",
+    "priority": 20
+  },
+  "scifi-setting": {
+    "id": "scifi-setting",
+    "attribute": "scifi-setting",
+    "text": "Space Opera or close to home?",
+    "options": [
+      {
+        "value": "home",
+        "label": "Home"
+      },
+      {
+        "value": "stars",
+        "label": "Stars"
+      }
+    ],
+    "source_qid": "scifi-nope",
+    "priority": 16
+  },
+  "alien-attitude": {
+    "id": "alien-attitude",
+    "attribute": "alien-attitude",
+    "text": "Friendlies or invaders?",
+    "options": [
+      {
+        "value": "friends",
+        "label": "Friends"
+      },
+      {
+        "value": "invaders",
+        "label": "Invaders"
+      }
+    ],
+    "source_qid": "scifi-nope-home",
+    "priority": 3
+  },
+  "is-comedy": {
+    "id": "is-comedy",
+    "attribute": "is-comedy",
+    "text": "Comedy?",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ],
+    "source_qid": "scifi-nope-stars",
+    "priority": 13
+  },
+  "origin": {
+    "id": "origin",
+    "attribute": "origin",
+    "text": "British or American?",
+    "options": [
+      {
+        "value": "uk",
+        "label": "UK"
+      },
+      {
+        "value": "usa",
+        "label": "USA"
+      }
+    ],
+    "source_qid": "scifi-nope-stars-yep",
+    "priority": 6
+  },
+  "is-trekkie": {
+    "id": "is-trekkie",
+    "attribute": "is-trekkie",
+    "text": "Trekkie?",
+    "options": [
+      {
+        "value": "seen-all",
+        "label": "Yep. But seen em all 1000X"
+      },
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ],
+    "source_qid": "scifi-nope-stars-nope",
+    "priority": 11
+  },
+  "wil-wheaton": {
+    "id": "wil-wheaton",
+    "attribute": "wil-wheaton",
+    "text": "Will Wheaton?",
+    "options": [
+      {
+        "value": "woot",
+        "label": "Woot"
+      },
+      {
+        "value": "noooo",
+        "label": "NOOOO!"
+      }
+    ],
+    "source_qid": "scifi-nope-stars-nope-yep",
+    "priority": 5
+  },
+  "study-field": {
+    "id": "study-field",
+    "attribute": "study-field",
+    "text": "What do you study?",
+    "options": [
+      {
+        "value": "poli-sci",
+        "label": "Poli-sci"
+      },
+      {
+        "value": "womens-lib",
+        "label": "Womens Lib"
+      },
+      {
+        "value": "sociology",
+        "label": "Sociology"
+      },
+      {
+        "value": "history",
+        "label": "History"
+      }
+    ],
+    "source_qid": "scifi-nope-stars-nope-yep-noooo",
+    "priority": 4
+  },
+  "likes-westerns": {
+    "id": "likes-westerns",
+    "attribute": "likes-westerns",
+    "text": "Like westerns?",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ],
+    "source_qid": "scifi-nope-stars-nope-nope",
+    "priority": 5
+  },
+  "likes-gateways": {
+    "id": "likes-gateways",
+    "attribute": "likes-gateways",
+    "text": "Time/Space Gateways?",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ],
+    "source_qid": "scifi-nope-stars-nope-nope-nope",
+    "priority": 4
+  },
+  "era": {
+    "id": "era",
+    "attribute": "era",
+    "text": "Classic or Modern?",
+    "options": [
+      {
+        "value": "modern",
+        "label": "Modern"
+      },
+      {
+        "value": "classic",
+        "label": "Classic"
+      }
+    ],
+    "source_qid": "scifi-nope-stars-nope-nope-nope-nope",
+    "priority": 2
+  },
+  "horror-theme": {
+    "id": "horror-theme",
+    "attribute": "horror-theme",
+    "text": "Vampires or Zombies?",
+    "options": [
+      {
+        "value": "zombies",
+        "label": "Zombies"
+      },
+      {
+        "value": "vampires",
+        "label": "Vampires"
+      },
+      {
+        "value": "neither",
+        "label": "Neither"
+      }
+    ],
+    "source_qid": "horror-root",
+    "priority": 9
+  },
+  "age-group": {
+    "id": "age-group",
+    "attribute": "age-group",
+    "text": "How old are you?",
+    "options": [
+      {
+        "value": "under-16",
+        "label": "<16"
+      },
+      {
+        "value": "over-16",
+        "label": ">16"
+      }
+    ],
+    "source_qid": "horror-vampires",
+    "priority": 5
+  },
+  "content-rating": {
+    "id": "content-rating",
+    "attribute": "content-rating",
+    "text": "SFW or NSFW?",
+    "options": [
+      {
+        "value": "sfw",
+        "label": "SFW"
+      },
+      {
+        "value": "nsfw",
+        "label": "NSFW"
+      }
+    ],
+    "source_qid": "horror-vampires-over-16",
+    "priority": 4
+  },
+  "seen-buffy": {
+    "id": "seen-buffy",
+    "attribute": "seen-buffy",
+    "text": "Seen Buffy?",
+    "options": [
+      {
+        "value": "nope",
+        "label": "Nope"
+      },
+      {
+        "value": "yep",
+        "label": "Yep"
+      }
+    ],
+    "source_qid": "horror-vampires-over-16-sfw",
+    "priority": 2
+  },
+  "anthology-style": {
+    "id": "anthology-style",
+    "attribute": "anthology-style",
+    "text": "Psychological or Gory?",
+    "options": [
+      {
+        "value": "psycho",
+        "label": "Psycho"
+      },
+      {
+        "value": "gory",
+        "label": "Gory"
+      }
+    ],
+    "source_qid": "horror-neither-yep",
+    "priority": 2
+  },
+  "slipstream-style": {
+    "id": "slipstream-style",
+    "attribute": "slipstream-style",
+    "text": "Action or Drama?",
+    "options": [
+      {
+        "value": "action",
+        "label": "Action"
+      },
+      {
+        "value": "drama",
+        "label": "Drama"
+      }
+    ],
+    "source_qid": "slipstream-root",
+    "priority": 8
+  },
+  "punk-subgenre": {
+    "id": "punk-subgenre",
+    "attribute": "punk-subgenre",
+    "text": "Biopunk or Steampunk?",
+    "options": [
+      {
+        "value": "steampunk",
+        "label": "Steampunk"
+      },
+      {
+        "value": "biopunk",
+        "label": "Biopunk"
+      }
+    ],
+    "source_qid": "slipstream-action",
+    "priority": 3
+  },
+  "creator-preference": {
+    "id": "creator-preference",
+    "attribute": "creator-preference",
+    "text": "Whedon or Cameron?",
+    "options": [
+      {
+        "value": "cameron",
+        "label": "Cameron"
+      },
+      {
+        "value": "whedon",
+        "label": "Whedon"
+      }
+    ],
+    "source_qid": "slipstream-action-biopunk",
+    "priority": 2
+  },
+  "seen-x-files": {
+    "id": "seen-x-files",
+    "attribute": "seen-x-files",
+    "text": "Have you seen X-files?",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      },
+      {
+        "value": "hated-it",
+        "label": "Hated it"
+      }
+    ],
+    "source_qid": "slipstream-drama",
+    "priority": 5
+  },
+  "ok-with-letdown": {
+    "id": "ok-with-letdown",
+    "attribute": "ok-with-letdown",
+    "text": "Are you OK with being let down?",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ],
+    "source_qid": "slipstream-drama-hated-it",
+    "priority": 3
+  },
+  "scott-bakula-opinion": {
+    "id": "scott-bakula-opinion",
+    "attribute": "scott-bakula-opinion",
+    "text": "How do you feel about Scott Bakula?",
+    "options": [
+      {
+        "value": "who",
+        "label": "Who?"
+      },
+      {
+        "value": "im-a-fan",
+        "label": "I'm a Fan"
+      }
+    ],
+    "source_qid": "slipstream-drama-hated-it-nope",
+    "priority": 2
+  }
+}

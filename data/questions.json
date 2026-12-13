@@ -1,0 +1,582 @@
+{
+  "fantasy-root": {
+    "id": "fantasy-root",
+    "text": "Urban or Period?",
+    "attribute": "fantasy-setting",
+    "genre": "fantasy",
+    "options": [
+      {
+        "value": "urban",
+        "label": "Urban"
+      },
+      {
+        "value": "period",
+        "label": "Period"
+      }
+    ]
+  },
+  "fantasy-urban": {
+    "id": "fantasy-urban",
+    "text": "Like Superheroes?",
+    "attribute": "likes-superheroes",
+    "genre": "fantasy",
+    "options": [
+      {
+        "value": "nope",
+        "label": "Nope"
+      },
+      {
+        "value": "yep",
+        "label": "Yep"
+      }
+    ]
+  },
+  "fantasy-urban-nope": {
+    "id": "fantasy-urban-nope",
+    "text": "How about Mythology?",
+    "attribute": "likes-mythology",
+    "genre": "fantasy",
+    "options": [
+      {
+        "value": "nope",
+        "label": "Nope"
+      },
+      {
+        "value": "yep",
+        "label": "Yep"
+      }
+    ]
+  },
+  "fantasy-urban-yep": {
+    "id": "fantasy-urban-yep",
+    "text": "Animated or Live Action?",
+    "attribute": "format",
+    "genre": "fantasy",
+    "options": [
+      {
+        "value": "live",
+        "label": "Live"
+      },
+      {
+        "value": "toons",
+        "label": "Toons"
+      }
+    ]
+  },
+  "fantasy-period": {
+    "id": "fantasy-period",
+    "text": "Myths or Legends?",
+    "attribute": "period-theme",
+    "genre": "fantasy",
+    "options": [
+      {
+        "value": "myths",
+        "label": "Myths"
+      },
+      {
+        "value": "legends",
+        "label": "Legends"
+      }
+    ]
+  },
+  "fantasy-period-myths": {
+    "id": "fantasy-period-myths",
+    "text": "Buff Dudes or Hot Girls?",
+    "attribute": "character-preference",
+    "genre": "fantasy",
+    "options": [
+      {
+        "value": "dudes",
+        "label": "Dudes"
+      },
+      {
+        "value": "ladies",
+        "label": "Ladies"
+      }
+    ]
+  },
+  "fantasy-period-legends": {
+    "id": "fantasy-period-legends",
+    "text": "Animated or Live Action?",
+    "attribute": "format",
+    "genre": "fantasy",
+    "options": [
+      {
+        "value": "live",
+        "label": "Live"
+      },
+      {
+        "value": "toons",
+        "label": "Toons"
+      }
+    ]
+  },
+  "fantasy-period-legends-live": {
+    "id": "fantasy-period-legends-live",
+    "text": "Like lots of nudity?",
+    "attribute": "likes-nudity",
+    "genre": "fantasy",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ]
+  },
+  "fantasy-period-legends-toons": {
+    "id": "fantasy-period-legends-toons",
+    "text": "Do you have a Gameboy?",
+    "attribute": "has-gameboy",
+    "genre": "fantasy",
+    "options": [
+      {
+        "value": "nope",
+        "label": "Nope"
+      },
+      {
+        "value": "yep",
+        "label": "Yep"
+      }
+    ]
+  },
+  "scifi-root": {
+    "id": "scifi-root",
+    "text": "Like anthologies?",
+    "attribute": "likes-anthologies",
+    "genre": "scifi",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ]
+  },
+  "scifi-nope": {
+    "id": "scifi-nope",
+    "text": "Space Opera or close to home?",
+    "attribute": "scifi-setting",
+    "genre": "scifi",
+    "options": [
+      {
+        "value": "home",
+        "label": "Home"
+      },
+      {
+        "value": "stars",
+        "label": "Stars"
+      }
+    ]
+  },
+  "scifi-nope-home": {
+    "id": "scifi-nope-home",
+    "text": "Friendlies or invaders?",
+    "attribute": "alien-attitude",
+    "genre": "scifi",
+    "options": [
+      {
+        "value": "friends",
+        "label": "Friends"
+      },
+      {
+        "value": "invaders",
+        "label": "Invaders"
+      }
+    ]
+  },
+  "scifi-nope-home-invaders": {
+    "id": "scifi-nope-home-invaders",
+    "text": "Animated or Live Action?",
+    "attribute": "format",
+    "genre": "scifi",
+    "options": [
+      {
+        "value": "live",
+        "label": "Live"
+      },
+      {
+        "value": "toons",
+        "label": "Toons"
+      }
+    ]
+  },
+  "scifi-nope-stars": {
+    "id": "scifi-nope-stars",
+    "text": "Comedy?",
+    "attribute": "is-comedy",
+    "genre": "scifi",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ]
+  },
+  "scifi-nope-stars-yep": {
+    "id": "scifi-nope-stars-yep",
+    "text": "British or American?",
+    "attribute": "origin",
+    "genre": "scifi",
+    "options": [
+      {
+        "value": "uk",
+        "label": "UK"
+      },
+      {
+        "value": "usa",
+        "label": "USA"
+      }
+    ]
+  },
+  "scifi-nope-stars-nope": {
+    "id": "scifi-nope-stars-nope",
+    "text": "Trekkie?",
+    "attribute": "is-trekkie",
+    "genre": "scifi",
+    "options": [
+      {
+        "value": "seen-all",
+        "label": "Yep. But seen em all 1000X"
+      },
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ]
+  },
+  "scifi-nope-stars-nope-yep": {
+    "id": "scifi-nope-stars-nope-yep",
+    "text": "Will Wheaton?",
+    "attribute": "wil-wheaton",
+    "genre": "scifi",
+    "options": [
+      {
+        "value": "woot",
+        "label": "Woot"
+      },
+      {
+        "value": "noooo",
+        "label": "NOOOO!"
+      }
+    ]
+  },
+  "scifi-nope-stars-nope-yep-noooo": {
+    "id": "scifi-nope-stars-nope-yep-noooo",
+    "text": "What do you study?",
+    "attribute": "study-field",
+    "genre": "scifi",
+    "options": [
+      {
+        "value": "poli-sci",
+        "label": "Poli-sci"
+      },
+      {
+        "value": "womens-lib",
+        "label": "Womens Lib"
+      },
+      {
+        "value": "sociology",
+        "label": "Sociology"
+      },
+      {
+        "value": "history",
+        "label": "History"
+      }
+    ]
+  },
+  "scifi-nope-stars-nope-nope": {
+    "id": "scifi-nope-stars-nope-nope",
+    "text": "Like westerns?",
+    "attribute": "likes-westerns",
+    "genre": "scifi",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ]
+  },
+  "scifi-nope-stars-nope-nope-nope": {
+    "id": "scifi-nope-stars-nope-nope-nope",
+    "text": "Time/Space Gateways?",
+    "attribute": "likes-gateways",
+    "genre": "scifi",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ]
+  },
+  "scifi-nope-stars-nope-nope-nope-yep": {
+    "id": "scifi-nope-stars-nope-nope-nope-yep",
+    "text": "British or American?",
+    "attribute": "origin",
+    "genre": "scifi",
+    "options": [
+      {
+        "value": "usa",
+        "label": "USA"
+      },
+      {
+        "value": "uk",
+        "label": "UK"
+      }
+    ]
+  },
+  "scifi-nope-stars-nope-nope-nope-nope": {
+    "id": "scifi-nope-stars-nope-nope-nope-nope",
+    "text": "Classic or Modern?",
+    "attribute": "era",
+    "genre": "scifi",
+    "options": [
+      {
+        "value": "modern",
+        "label": "Modern"
+      },
+      {
+        "value": "classic",
+        "label": "Classic"
+      }
+    ]
+  },
+  "horror-root": {
+    "id": "horror-root",
+    "text": "Vampires or Zombies?",
+    "attribute": "horror-theme",
+    "genre": "horror",
+    "options": [
+      {
+        "value": "zombies",
+        "label": "Zombies"
+      },
+      {
+        "value": "vampires",
+        "label": "Vampires"
+      },
+      {
+        "value": "neither",
+        "label": "Neither"
+      }
+    ]
+  },
+  "horror-vampires": {
+    "id": "horror-vampires",
+    "text": "How old are you?",
+    "attribute": "age-group",
+    "genre": "horror",
+    "options": [
+      {
+        "value": "under-16",
+        "label": "<16"
+      },
+      {
+        "value": "over-16",
+        "label": ">16"
+      }
+    ]
+  },
+  "horror-vampires-over-16": {
+    "id": "horror-vampires-over-16",
+    "text": "SFW or NSFW?",
+    "attribute": "content-rating",
+    "genre": "horror",
+    "options": [
+      {
+        "value": "sfw",
+        "label": "SFW"
+      },
+      {
+        "value": "nsfw",
+        "label": "NSFW"
+      }
+    ]
+  },
+  "horror-vampires-over-16-sfw": {
+    "id": "horror-vampires-over-16-sfw",
+    "text": "Seen Buffy?",
+    "attribute": "seen-buffy",
+    "genre": "horror",
+    "options": [
+      {
+        "value": "nope",
+        "label": "Nope"
+      },
+      {
+        "value": "yep",
+        "label": "Yep"
+      }
+    ]
+  },
+  "horror-vampires-over-16-nsfw": {
+    "id": "horror-vampires-over-16-nsfw",
+    "text": "British or American?",
+    "attribute": "origin",
+    "genre": "horror",
+    "options": [
+      {
+        "value": "uk",
+        "label": "UK"
+      },
+      {
+        "value": "usa",
+        "label": "USA"
+      }
+    ]
+  },
+  "horror-neither": {
+    "id": "horror-neither",
+    "text": "Like anthologies?",
+    "attribute": "likes-anthologies",
+    "genre": "horror",
+    "options": [
+      {
+        "value": "nope",
+        "label": "Nope"
+      },
+      {
+        "value": "yep",
+        "label": "Yep"
+      }
+    ]
+  },
+  "horror-neither-yep": {
+    "id": "horror-neither-yep",
+    "text": "Psychological or Gory?",
+    "attribute": "anthology-style",
+    "genre": "horror",
+    "options": [
+      {
+        "value": "psycho",
+        "label": "Psycho"
+      },
+      {
+        "value": "gory",
+        "label": "Gory"
+      }
+    ]
+  },
+  "slipstream-root": {
+    "id": "slipstream-root",
+    "text": "Action or Drama?",
+    "attribute": "slipstream-style",
+    "genre": "slipstream",
+    "options": [
+      {
+        "value": "action",
+        "label": "Action"
+      },
+      {
+        "value": "drama",
+        "label": "Drama"
+      }
+    ]
+  },
+  "slipstream-action": {
+    "id": "slipstream-action",
+    "text": "Biopunk or Steampunk?",
+    "attribute": "punk-subgenre",
+    "genre": "slipstream",
+    "options": [
+      {
+        "value": "steampunk",
+        "label": "Steampunk"
+      },
+      {
+        "value": "biopunk",
+        "label": "Biopunk"
+      }
+    ]
+  },
+  "slipstream-action-biopunk": {
+    "id": "slipstream-action-biopunk",
+    "text": "Whedon or Cameron?",
+    "attribute": "creator-preference",
+    "genre": "slipstream",
+    "options": [
+      {
+        "value": "cameron",
+        "label": "Cameron"
+      },
+      {
+        "value": "whedon",
+        "label": "Whedon"
+      }
+    ]
+  },
+  "slipstream-drama": {
+    "id": "slipstream-drama",
+    "text": "Have you seen X-files?",
+    "attribute": "seen-x-files",
+    "genre": "slipstream",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      },
+      {
+        "value": "hated-it",
+        "label": "Hated it"
+      }
+    ]
+  },
+  "slipstream-drama-hated-it": {
+    "id": "slipstream-drama-hated-it",
+    "text": "Are you OK with being let down?",
+    "attribute": "ok-with-letdown",
+    "genre": "slipstream",
+    "options": [
+      {
+        "value": "yep",
+        "label": "Yep"
+      },
+      {
+        "value": "nope",
+        "label": "Nope"
+      }
+    ]
+  },
+  "slipstream-drama-hated-it-nope": {
+    "id": "slipstream-drama-hated-it-nope",
+    "text": "How do you feel about Scott Bakula?",
+    "attribute": "scott-bakula-opinion",
+    "genre": "slipstream",
+    "options": [
+      {
+        "value": "who",
+        "label": "Who?"
+      },
+      {
+        "value": "im-a-fan",
+        "label": "I'm a Fan"
+      }
+    ]
+  }
+}

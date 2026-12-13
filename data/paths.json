@@ -1,0 +1,946 @@
+[
+  {
+    "genre": "fantasy",
+    "steps": [
+      {
+        "qid": "fantasy-root",
+        "value": "urban"
+      },
+      {
+        "qid": "fantasy-urban",
+        "value": "nope"
+      },
+      {
+        "qid": "fantasy-urban-nope",
+        "value": "nope"
+      }
+    ],
+    "result": "the-dresden-files"
+  },
+  {
+    "genre": "fantasy",
+    "steps": [
+      {
+        "qid": "fantasy-root",
+        "value": "urban"
+      },
+      {
+        "qid": "fantasy-urban",
+        "value": "nope"
+      },
+      {
+        "qid": "fantasy-urban-nope",
+        "value": "yep"
+      }
+    ],
+    "result": "highlander"
+  },
+  {
+    "genre": "fantasy",
+    "steps": [
+      {
+        "qid": "fantasy-root",
+        "value": "urban"
+      },
+      {
+        "qid": "fantasy-urban",
+        "value": "yep"
+      },
+      {
+        "qid": "fantasy-urban-yep",
+        "value": "live"
+      }
+    ],
+    "result": "smallville"
+  },
+  {
+    "genre": "fantasy",
+    "steps": [
+      {
+        "qid": "fantasy-root",
+        "value": "urban"
+      },
+      {
+        "qid": "fantasy-urban",
+        "value": "yep"
+      },
+      {
+        "qid": "fantasy-urban-yep",
+        "value": "toons"
+      }
+    ],
+    "result": "the-tick"
+  },
+  {
+    "genre": "fantasy",
+    "steps": [
+      {
+        "qid": "fantasy-root",
+        "value": "period"
+      },
+      {
+        "qid": "fantasy-period",
+        "value": "myths"
+      },
+      {
+        "qid": "fantasy-period-myths",
+        "value": "dudes"
+      }
+    ],
+    "result": "hercules"
+  },
+  {
+    "genre": "fantasy",
+    "steps": [
+      {
+        "qid": "fantasy-root",
+        "value": "period"
+      },
+      {
+        "qid": "fantasy-period",
+        "value": "myths"
+      },
+      {
+        "qid": "fantasy-period-myths",
+        "value": "ladies"
+      }
+    ],
+    "result": "xena"
+  },
+  {
+    "genre": "fantasy",
+    "steps": [
+      {
+        "qid": "fantasy-root",
+        "value": "period"
+      },
+      {
+        "qid": "fantasy-period",
+        "value": "legends"
+      },
+      {
+        "qid": "fantasy-period-legends",
+        "value": "live"
+      },
+      {
+        "qid": "fantasy-period-legends-live",
+        "value": "yep"
+      }
+    ],
+    "result": "spartacus"
+  },
+  {
+    "genre": "fantasy",
+    "steps": [
+      {
+        "qid": "fantasy-root",
+        "value": "period"
+      },
+      {
+        "qid": "fantasy-period",
+        "value": "legends"
+      },
+      {
+        "qid": "fantasy-period-legends",
+        "value": "live"
+      },
+      {
+        "qid": "fantasy-period-legends-live",
+        "value": "nope"
+      }
+    ],
+    "result": "legend-of-the-seeker"
+  },
+  {
+    "genre": "fantasy",
+    "steps": [
+      {
+        "qid": "fantasy-root",
+        "value": "period"
+      },
+      {
+        "qid": "fantasy-period",
+        "value": "legends"
+      },
+      {
+        "qid": "fantasy-period-legends",
+        "value": "toons"
+      },
+      {
+        "qid": "fantasy-period-legends-toons",
+        "value": "nope"
+      }
+    ],
+    "result": "avatar-the-last-airbender"
+  },
+  {
+    "genre": "fantasy",
+    "steps": [
+      {
+        "qid": "fantasy-root",
+        "value": "period"
+      },
+      {
+        "qid": "fantasy-period",
+        "value": "legends"
+      },
+      {
+        "qid": "fantasy-period-legends",
+        "value": "toons"
+      },
+      {
+        "qid": "fantasy-period-legends-toons",
+        "value": "yep"
+      }
+    ],
+    "result": "pokemon"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "yep"
+      }
+    ],
+    "result": "the-outer-limits"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "home"
+      },
+      {
+        "qid": "scifi-nope-home",
+        "value": "friends"
+      }
+    ],
+    "result": "alien-nation"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "home"
+      },
+      {
+        "qid": "scifi-nope-home",
+        "value": "invaders"
+      },
+      {
+        "qid": "scifi-nope-home-invaders",
+        "value": "live"
+      }
+    ],
+    "result": "v"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "home"
+      },
+      {
+        "qid": "scifi-nope-home",
+        "value": "invaders"
+      },
+      {
+        "qid": "scifi-nope-home-invaders",
+        "value": "toons"
+      }
+    ],
+    "result": "invader-zim"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "stars"
+      },
+      {
+        "qid": "scifi-nope-stars",
+        "value": "yep"
+      },
+      {
+        "qid": "scifi-nope-stars-yep",
+        "value": "uk"
+      }
+    ],
+    "result": "red-dwarf"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "stars"
+      },
+      {
+        "qid": "scifi-nope-stars",
+        "value": "yep"
+      },
+      {
+        "qid": "scifi-nope-stars-yep",
+        "value": "usa"
+      }
+    ],
+    "result": "futurama"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "stars"
+      },
+      {
+        "qid": "scifi-nope-stars",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope",
+        "value": "seen-all"
+      }
+    ],
+    "result": "earth-final-conflict"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "stars"
+      },
+      {
+        "qid": "scifi-nope-stars",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope",
+        "value": "yep"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-yep",
+        "value": "woot"
+      }
+    ],
+    "result": "star-trek-tng"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "stars"
+      },
+      {
+        "qid": "scifi-nope-stars",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope",
+        "value": "yep"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-yep",
+        "value": "noooo"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-yep-noooo",
+        "value": "poli-sci"
+      }
+    ],
+    "result": "star-trek-ds9"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "stars"
+      },
+      {
+        "qid": "scifi-nope-stars",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope",
+        "value": "yep"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-yep",
+        "value": "noooo"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-yep-noooo",
+        "value": "womens-lib"
+      }
+    ],
+    "result": "star-trek-voyager"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "stars"
+      },
+      {
+        "qid": "scifi-nope-stars",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope",
+        "value": "yep"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-yep",
+        "value": "noooo"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-yep-noooo",
+        "value": "sociology"
+      }
+    ],
+    "result": "star-trek-tos"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "stars"
+      },
+      {
+        "qid": "scifi-nope-stars",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope",
+        "value": "yep"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-yep",
+        "value": "noooo"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-yep-noooo",
+        "value": "history"
+      }
+    ],
+    "result": "star-trek-enterprise"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "stars"
+      },
+      {
+        "qid": "scifi-nope-stars",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-nope",
+        "value": "yep"
+      }
+    ],
+    "result": "firefly"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "stars"
+      },
+      {
+        "qid": "scifi-nope-stars",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-nope",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-nope-nope",
+        "value": "yep"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-nope-nope-yep",
+        "value": "usa"
+      }
+    ],
+    "result": "stargate-sg1"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "stars"
+      },
+      {
+        "qid": "scifi-nope-stars",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-nope",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-nope-nope",
+        "value": "yep"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-nope-nope-yep",
+        "value": "uk"
+      }
+    ],
+    "result": "doctor-who"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "stars"
+      },
+      {
+        "qid": "scifi-nope-stars",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-nope",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-nope-nope",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-nope-nope-nope",
+        "value": "modern"
+      }
+    ],
+    "result": "battlestar-galactica-modern"
+  },
+  {
+    "genre": "scifi",
+    "steps": [
+      {
+        "qid": "scifi-root",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope",
+        "value": "stars"
+      },
+      {
+        "qid": "scifi-nope-stars",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-nope",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-nope-nope",
+        "value": "nope"
+      },
+      {
+        "qid": "scifi-nope-stars-nope-nope-nope-nope",
+        "value": "classic"
+      }
+    ],
+    "result": "battlestar-galactica-classic"
+  },
+  {
+    "genre": "horror",
+    "steps": [
+      {
+        "qid": "horror-root",
+        "value": "zombies"
+      }
+    ],
+    "result": "the-walking-dead"
+  },
+  {
+    "genre": "horror",
+    "steps": [
+      {
+        "qid": "horror-root",
+        "value": "vampires"
+      },
+      {
+        "qid": "horror-vampires",
+        "value": "under-16"
+      }
+    ],
+    "result": "the-vampire-diaries"
+  },
+  {
+    "genre": "horror",
+    "steps": [
+      {
+        "qid": "horror-root",
+        "value": "vampires"
+      },
+      {
+        "qid": "horror-vampires",
+        "value": "over-16"
+      },
+      {
+        "qid": "horror-vampires-over-16",
+        "value": "sfw"
+      },
+      {
+        "qid": "horror-vampires-over-16-sfw",
+        "value": "nope"
+      }
+    ],
+    "result": "buffy-the-vampire-slayer"
+  },
+  {
+    "genre": "horror",
+    "steps": [
+      {
+        "qid": "horror-root",
+        "value": "vampires"
+      },
+      {
+        "qid": "horror-vampires",
+        "value": "over-16"
+      },
+      {
+        "qid": "horror-vampires-over-16",
+        "value": "sfw"
+      },
+      {
+        "qid": "horror-vampires-over-16-sfw",
+        "value": "yep"
+      }
+    ],
+    "result": "angel"
+  },
+  {
+    "genre": "horror",
+    "steps": [
+      {
+        "qid": "horror-root",
+        "value": "vampires"
+      },
+      {
+        "qid": "horror-vampires",
+        "value": "over-16"
+      },
+      {
+        "qid": "horror-vampires-over-16",
+        "value": "nsfw"
+      },
+      {
+        "qid": "horror-vampires-over-16-nsfw",
+        "value": "uk"
+      }
+    ],
+    "result": "being-human"
+  },
+  {
+    "genre": "horror",
+    "steps": [
+      {
+        "qid": "horror-root",
+        "value": "vampires"
+      },
+      {
+        "qid": "horror-vampires",
+        "value": "over-16"
+      },
+      {
+        "qid": "horror-vampires-over-16",
+        "value": "nsfw"
+      },
+      {
+        "qid": "horror-vampires-over-16-nsfw",
+        "value": "usa"
+      }
+    ],
+    "result": "true-blood"
+  },
+  {
+    "genre": "horror",
+    "steps": [
+      {
+        "qid": "horror-root",
+        "value": "neither"
+      },
+      {
+        "qid": "horror-neither",
+        "value": "nope"
+      }
+    ],
+    "result": "charmed"
+  },
+  {
+    "genre": "horror",
+    "steps": [
+      {
+        "qid": "horror-root",
+        "value": "neither"
+      },
+      {
+        "qid": "horror-neither",
+        "value": "yep"
+      },
+      {
+        "qid": "horror-neither-yep",
+        "value": "psycho"
+      }
+    ],
+    "result": "the-twilight-zone"
+  },
+  {
+    "genre": "horror",
+    "steps": [
+      {
+        "qid": "horror-root",
+        "value": "neither"
+      },
+      {
+        "qid": "horror-neither",
+        "value": "yep"
+      },
+      {
+        "qid": "horror-neither-yep",
+        "value": "gory"
+      }
+    ],
+    "result": "tales-from-the-crypt"
+  },
+  {
+    "genre": "slipstream",
+    "steps": [
+      {
+        "qid": "slipstream-root",
+        "value": "action"
+      },
+      {
+        "qid": "slipstream-action",
+        "value": "steampunk"
+      }
+    ],
+    "result": "sanctuary"
+  },
+  {
+    "genre": "slipstream",
+    "steps": [
+      {
+        "qid": "slipstream-root",
+        "value": "action"
+      },
+      {
+        "qid": "slipstream-action",
+        "value": "biopunk"
+      },
+      {
+        "qid": "slipstream-action-biopunk",
+        "value": "cameron"
+      }
+    ],
+    "result": "dark-angel"
+  },
+  {
+    "genre": "slipstream",
+    "steps": [
+      {
+        "qid": "slipstream-root",
+        "value": "action"
+      },
+      {
+        "qid": "slipstream-action",
+        "value": "biopunk"
+      },
+      {
+        "qid": "slipstream-action-biopunk",
+        "value": "whedon"
+      }
+    ],
+    "result": "dollhouse"
+  },
+  {
+    "genre": "slipstream",
+    "steps": [
+      {
+        "qid": "slipstream-root",
+        "value": "drama"
+      },
+      {
+        "qid": "slipstream-drama",
+        "value": "yep"
+      }
+    ],
+    "result": "fringe"
+  },
+  {
+    "genre": "slipstream",
+    "steps": [
+      {
+        "qid": "slipstream-root",
+        "value": "drama"
+      },
+      {
+        "qid": "slipstream-drama",
+        "value": "nope"
+      }
+    ],
+    "result": "the-x-files"
+  },
+  {
+    "genre": "slipstream",
+    "steps": [
+      {
+        "qid": "slipstream-root",
+        "value": "drama"
+      },
+      {
+        "qid": "slipstream-drama",
+        "value": "hated-it"
+      },
+      {
+        "qid": "slipstream-drama-hated-it",
+        "value": "yep"
+      }
+    ],
+    "result": "lost"
+  },
+  {
+    "genre": "slipstream",
+    "steps": [
+      {
+        "qid": "slipstream-root",
+        "value": "drama"
+      },
+      {
+        "qid": "slipstream-drama",
+        "value": "hated-it"
+      },
+      {
+        "qid": "slipstream-drama-hated-it",
+        "value": "nope"
+      },
+      {
+        "qid": "slipstream-drama-hated-it-nope",
+        "value": "who"
+      }
+    ],
+    "result": "warehouse-13"
+  },
+  {
+    "genre": "slipstream",
+    "steps": [
+      {
+        "qid": "slipstream-root",
+        "value": "drama"
+      },
+      {
+        "qid": "slipstream-drama",
+        "value": "hated-it"
+      },
+      {
+        "qid": "slipstream-drama-hated-it",
+        "value": "nope"
+      },
+      {
+        "qid": "slipstream-drama-hated-it-nope",
+        "value": "im-a-fan"
+      }
+    ],
+    "result": "quantum-leap"
+  }
+]

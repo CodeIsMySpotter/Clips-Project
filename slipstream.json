@@ -1,0 +1,112 @@
+{
+  "slipstream": {
+    "label": "Slipstream",
+    "next": {
+      "attribute": "slipstream-style",
+      "question": "Action or Drama?",
+      "options": {
+        "action": {
+          "label": "Action",
+          "next": {
+            "attribute": "punk-subgenre",
+            "question": "Biopunk or Steampunk?",
+            "options": {
+              "steampunk": {
+                "label": "Steampunk",
+                "recommendation": {
+                  "id": "sanctuary",
+                  "title": "Sanctuary"
+                }
+              },
+              "biopunk": {
+                "label": "Biopunk",
+                "next": {
+                  "attribute": "creator-preference",
+                  "question": "Whedon or Cameron?",
+                  "options": {
+                    "cameron": {
+                      "label": "Cameron",
+                      "recommendation": {
+                        "id": "dark-angel",
+                        "title": "Dark Angel"
+                      }
+                    },
+                    "whedon": {
+                      "label": "Whedon",
+                      "recommendation": {
+                        "id": "dollhouse",
+                        "title": "Dollhouse"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "drama": {
+          "label": "Drama",
+          "next": {
+            "attribute": "seen-x-files",
+            "question": "Have you seen X-files?",
+            "options": {
+              "yep": {
+                "label": "Yep",
+                "recommendation": {
+                  "id": "fringe",
+                  "title": "Fringe"
+                }
+              },
+              "nope": {
+                "label": "Nope",
+                "recommendation": {
+                  "id": "the-x-files",
+                  "title": "The X-Files"
+                }
+              },
+              "hated-it": {
+                "label": "Hated it",
+                "next": {
+                  "attribute": "ok-with-letdown",
+                  "question": "Are you OK with being let down?",
+                  "options": {
+                    "yep": {
+                      "label": "Yep",
+                      "recommendation": {
+                        "id": "lost",
+                        "title": "Lost"
+                      }
+                    },
+                    "nope": {
+                      "label": "Nope",
+                      "next": {
+                        "attribute": "scott-bakula-opinion",
+                        "question": "How do you feel about Scott Bakula?",
+                        "options": {
+                          "who": {
+                            "label": "Who?",
+                            "recommendation": {
+                              "id": "warehouse-13",
+                              "title": "Warehouse 13"
+                            }
+                          },
+                          "im-a-fan": {
+                            "label": "I'm a Fan",
+                            "recommendation": {
+                              "id": "quantum-leap",
+                              "title": "Quantum Leap"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

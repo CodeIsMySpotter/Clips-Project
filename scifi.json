@@ -1,0 +1,238 @@
+{
+  "scifi": {
+    "label": "SciFi",
+    "next": {
+      "attribute": "likes-anthologies",
+      "question": "Like anthologies?",
+      "options": {
+        "yep": {
+          "label": "Yep",
+          "recommendation": {
+            "id": "the-outer-limits",
+            "title": "The Outer Limits"
+          }
+        },
+        "nope": {
+          "label": "Nope",
+          "next": {
+            "attribute": "scifi-setting",
+            "question": "Space Opera or close to home?",
+            "options": {
+              "home": {
+                "label": "Home",
+                "next": {
+                  "attribute": "alien-attitude",
+                  "question": "Friendlies or invaders?",
+                  "options": {
+                    "friends": {
+                      "label": "Friends",
+                      "recommendation": {
+                        "id": "alien-nation",
+                        "title": "Alien Nation"
+                      }
+                    },
+                    "invaders": {
+                      "label": "Invaders",
+                      "next": {
+                        "attribute": "format",
+                        "question": "Animated or Live Action?",
+                        "options": {
+                          "live": {
+                            "label": "Live",
+                            "recommendation": {
+                              "id": "v",
+                              "title": "V"
+                            }
+                          },
+                          "toons": {
+                            "label": "Toons",
+                            "recommendation": {
+                              "id": "invader-zim",
+                              "title": "Invader Zim"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "stars": {
+                "label": "Stars",
+                "next": {
+                  "attribute": "is-comedy",
+                  "question": "Comedy?",
+                  "options": {
+                    "yep": {
+                      "label": "Yep",
+                      "next": {
+                        "attribute": "origin",
+                        "question": "British or American?",
+                        "options": {
+                          "uk": {
+                            "label": "UK",
+                            "recommendation": {
+                              "id": "red-dwarf",
+                              "title": "Red Dwarf"
+                            }
+                          },
+                          "usa": {
+                            "label": "USA",
+                            "recommendation": {
+                              "id": "futurama",
+                              "title": "Futurama"
+                            }
+                          }
+                        }
+                      }
+                    },
+                    "nope": {
+                      "label": "Nope",
+                      "next": {
+                        "attribute": "is-trekkie",
+                        "question": "Trekkie?",
+                        "options": {
+                          "seen-all": {
+                            "label": "Yep. But seen em all 1000X",
+                            "recommendation": {
+                              "id": "earth-final-conflict",
+                              "title": "Gene Roddenberry's Earth: Final Conflict"
+                            }
+                          },
+                          "yep": {
+                            "label": "Yep",
+                            "next": {
+                              "attribute": "wil-wheaton",
+                              "question": "Will Wheaton?",
+                              "options": {
+                                "woot": {
+                                  "label": "Woot",
+                                  "recommendation": {
+                                    "id": "star-trek-tng",
+                                    "title": "Star Trek: The Next Generation"
+                                  }
+                                },
+                                "noooo": {
+                                  "label": "NOOOO!",
+                                  "next": {
+                                    "attribute": "study-field",
+                                    "question": "What do you study?",
+                                    "options": {
+                                      "poli-sci": {
+                                        "label": "Poli-sci",
+                                        "recommendation": {
+                                          "id": "star-trek-ds9",
+                                          "title": "Star Trek: Deep Space Nine"
+                                        }
+                                      },
+                                      "womens-lib": {
+                                        "label": "Womens Lib",
+                                        "recommendation": {
+                                          "id": "star-trek-voyager",
+                                          "title": "Star Trek: Voyager"
+                                        }
+                                      },
+                                      "sociology": {
+                                        "label": "Sociology",
+                                        "recommendation": {
+                                          "id": "star-trek-tos",
+                                          "title": "Star Trek: The Original Series"
+                                        }
+                                      },
+                                      "history": {
+                                        "label": "History",
+                                        "recommendation": {
+                                          "id": "star-trek-enterprise",
+                                          "title": "Star Trek: Enterprise"
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          },
+                          "nope": {
+                            "label": "Nope",
+                            "next": {
+                              "attribute": "likes-westerns",
+                              "question": "Like westerns?",
+                              "options": {
+                                "yep": {
+                                  "label": "Yep",
+                                  "recommendation": {
+                                    "id": "firefly",
+                                    "title": "Firefly"
+                                  }
+                                },
+                                "nope": {
+                                  "label": "Nope",
+                                  "next": {
+                                    "attribute": "likes-gateways",
+                                    "question": "Time/Space Gateways?",
+                                    "options": {
+                                      "yep": {
+                                        "label": "Yep",
+                                        "next": {
+                                          "attribute": "origin",
+                                          "question": "British or American?",
+                                          "options": {
+                                            "usa": {
+                                              "label": "USA",
+                                              "recommendation": {
+                                                "id": "stargate-sg1",
+                                                "title": "Stargate SG-1"
+                                              }
+                                            },
+                                            "uk": {
+                                              "label": "UK",
+                                              "recommendation": {
+                                                "id": "doctor-who",
+                                                "title": "Doctor Who"
+                                              }
+                                            }
+                                          }
+                                        }
+                                      },
+                                      "nope": {
+                                        "label": "Nope",
+                                        "next": {
+                                          "attribute": "era",
+                                          "question": "Classic or Modern?",
+                                          "options": {
+                                            "modern": {
+                                              "label": "Modern",
+                                              "recommendation": {
+                                                "id": "battlestar-galactica-modern",
+                                                "title": "Battlestar Galactica (2004)"
+                                              }
+                                            },
+                                            "classic": {
+                                              "label": "Classic",
+                                              "recommendation": {
+                                                "id": "battlestar-galactica-classic",
+                                                "title": "Battlestar Galactica (1978)"
+                                              }
+                                            }
+                                          }
+                                        }
+                                      }
+                                    }
+                                  }
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

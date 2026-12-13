@@ -1,0 +1,524 @@
+{
+  "the-dresden-files": {
+    "id": "the-dresden-files",
+    "title": "The Dresden Files",
+    "genre": "fantasy",
+    "order": 1,
+    "features": {
+      "fantasy-setting": "urban",
+      "likes-superheroes": "nope",
+      "likes-mythology": "nope"
+    }
+  },
+  "highlander": {
+    "id": "highlander",
+    "title": "Highlander",
+    "genre": "fantasy",
+    "order": 2,
+    "features": {
+      "fantasy-setting": "urban",
+      "likes-superheroes": "nope",
+      "likes-mythology": "yep"
+    }
+  },
+  "smallville": {
+    "id": "smallville",
+    "title": "Smallville",
+    "genre": "fantasy",
+    "order": 3,
+    "features": {
+      "fantasy-setting": "urban",
+      "likes-superheroes": "yep",
+      "format": "live"
+    }
+  },
+  "the-tick": {
+    "id": "the-tick",
+    "title": "The Tick",
+    "genre": "fantasy",
+    "order": 4,
+    "features": {
+      "fantasy-setting": "urban",
+      "likes-superheroes": "yep",
+      "format": "toons"
+    }
+  },
+  "hercules": {
+    "id": "hercules",
+    "title": "Hercules: The Legendary Journeys",
+    "genre": "fantasy",
+    "order": 5,
+    "features": {
+      "fantasy-setting": "period",
+      "period-theme": "myths",
+      "character-preference": "dudes"
+    }
+  },
+  "xena": {
+    "id": "xena",
+    "title": "Xena: Warrior Princess",
+    "genre": "fantasy",
+    "order": 6,
+    "features": {
+      "fantasy-setting": "period",
+      "period-theme": "myths",
+      "character-preference": "ladies"
+    }
+  },
+  "spartacus": {
+    "id": "spartacus",
+    "title": "Spartacus",
+    "genre": "fantasy",
+    "order": 7,
+    "features": {
+      "fantasy-setting": "period",
+      "period-theme": "legends",
+      "format": "live",
+      "likes-nudity": "yep"
+    }
+  },
+  "legend-of-the-seeker": {
+    "id": "legend-of-the-seeker",
+    "title": "Legend of the Seeker",
+    "genre": "fantasy",
+    "order": 8,
+    "features": {
+      "fantasy-setting": "period",
+      "period-theme": "legends",
+      "format": "live",
+      "likes-nudity": "nope"
+    }
+  },
+  "avatar-the-last-airbender": {
+    "id": "avatar-the-last-airbender",
+    "title": "Avatar: The Last Airbender",
+    "genre": "fantasy",
+    "order": 9,
+    "features": {
+      "fantasy-setting": "period",
+      "period-theme": "legends",
+      "format": "toons",
+      "has-gameboy": "nope"
+    }
+  },
+  "pokemon": {
+    "id": "pokemon",
+    "title": "Pokémon",
+    "genre": "fantasy",
+    "order": 10,
+    "features": {
+      "fantasy-setting": "period",
+      "period-theme": "legends",
+      "format": "toons",
+      "has-gameboy": "yep"
+    }
+  },
+  "the-outer-limits": {
+    "id": "the-outer-limits",
+    "title": "The Outer Limits",
+    "genre": "scifi",
+    "order": 11,
+    "features": {
+      "likes-anthologies": "yep"
+    }
+  },
+  "alien-nation": {
+    "id": "alien-nation",
+    "title": "Alien Nation",
+    "genre": "scifi",
+    "order": 12,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "home",
+      "alien-attitude": "friends"
+    }
+  },
+  "v": {
+    "id": "v",
+    "title": "V",
+    "genre": "scifi",
+    "order": 13,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "home",
+      "alien-attitude": "invaders",
+      "format": "live"
+    }
+  },
+  "invader-zim": {
+    "id": "invader-zim",
+    "title": "Invader Zim",
+    "genre": "scifi",
+    "order": 14,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "home",
+      "alien-attitude": "invaders",
+      "format": "toons"
+    }
+  },
+  "red-dwarf": {
+    "id": "red-dwarf",
+    "title": "Red Dwarf",
+    "genre": "scifi",
+    "order": 15,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "stars",
+      "is-comedy": "yep",
+      "origin": "uk"
+    }
+  },
+  "futurama": {
+    "id": "futurama",
+    "title": "Futurama",
+    "genre": "scifi",
+    "order": 16,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "stars",
+      "is-comedy": "yep",
+      "origin": "usa"
+    }
+  },
+  "earth-final-conflict": {
+    "id": "earth-final-conflict",
+    "title": "Gene Roddenberry's Earth: Final Conflict",
+    "genre": "scifi",
+    "order": 17,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "stars",
+      "is-comedy": "nope",
+      "is-trekkie": "seen-all"
+    }
+  },
+  "star-trek-tng": {
+    "id": "star-trek-tng",
+    "title": "Star Trek: The Next Generation",
+    "genre": "scifi",
+    "order": 18,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "stars",
+      "is-comedy": "nope",
+      "is-trekkie": "yep",
+      "wil-wheaton": "woot"
+    }
+  },
+  "star-trek-ds9": {
+    "id": "star-trek-ds9",
+    "title": "Star Trek: Deep Space Nine",
+    "genre": "scifi",
+    "order": 19,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "stars",
+      "is-comedy": "nope",
+      "is-trekkie": "yep",
+      "wil-wheaton": "noooo",
+      "study-field": "poli-sci"
+    }
+  },
+  "star-trek-voyager": {
+    "id": "star-trek-voyager",
+    "title": "Star Trek: Voyager",
+    "genre": "scifi",
+    "order": 20,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "stars",
+      "is-comedy": "nope",
+      "is-trekkie": "yep",
+      "wil-wheaton": "noooo",
+      "study-field": "womens-lib"
+    }
+  },
+  "star-trek-tos": {
+    "id": "star-trek-tos",
+    "title": "Star Trek: The Original Series",
+    "genre": "scifi",
+    "order": 21,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "stars",
+      "is-comedy": "nope",
+      "is-trekkie": "yep",
+      "wil-wheaton": "noooo",
+      "study-field": "sociology"
+    }
+  },
+  "star-trek-enterprise": {
+    "id": "star-trek-enterprise",
+    "title": "Star Trek: Enterprise",
+    "genre": "scifi",
+    "order": 22,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "stars",
+      "is-comedy": "nope",
+      "is-trekkie": "yep",
+      "wil-wheaton": "noooo",
+      "study-field": "history"
+    }
+  },
+  "firefly": {
+    "id": "firefly",
+    "title": "Firefly",
+    "genre": "scifi",
+    "order": 23,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "stars",
+      "is-comedy": "nope",
+      "is-trekkie": "nope",
+      "likes-westerns": "yep"
+    }
+  },
+  "stargate-sg1": {
+    "id": "stargate-sg1",
+    "title": "Stargate SG-1",
+    "genre": "scifi",
+    "order": 24,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "stars",
+      "is-comedy": "nope",
+      "is-trekkie": "nope",
+      "likes-westerns": "nope",
+      "likes-gateways": "yep",
+      "origin": "usa"
+    }
+  },
+  "doctor-who": {
+    "id": "doctor-who",
+    "title": "Doctor Who",
+    "genre": "scifi",
+    "order": 25,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "stars",
+      "is-comedy": "nope",
+      "is-trekkie": "nope",
+      "likes-westerns": "nope",
+      "likes-gateways": "yep",
+      "origin": "uk"
+    }
+  },
+  "battlestar-galactica-modern": {
+    "id": "battlestar-galactica-modern",
+    "title": "Battlestar Galactica (2004)",
+    "genre": "scifi",
+    "order": 26,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "stars",
+      "is-comedy": "nope",
+      "is-trekkie": "nope",
+      "likes-westerns": "nope",
+      "likes-gateways": "nope",
+      "era": "modern"
+    }
+  },
+  "battlestar-galactica-classic": {
+    "id": "battlestar-galactica-classic",
+    "title": "Battlestar Galactica (1978)",
+    "genre": "scifi",
+    "order": 27,
+    "features": {
+      "likes-anthologies": "nope",
+      "scifi-setting": "stars",
+      "is-comedy": "nope",
+      "is-trekkie": "nope",
+      "likes-westerns": "nope",
+      "likes-gateways": "nope",
+      "era": "classic"
+    }
+  },
+  "the-walking-dead": {
+    "id": "the-walking-dead",
+    "title": "The Walking Dead",
+    "genre": "horror",
+    "order": 28,
+    "features": {
+      "horror-theme": "zombies"
+    }
+  },
+  "the-vampire-diaries": {
+    "id": "the-vampire-diaries",
+    "title": "The Vampire Diaries",
+    "genre": "horror",
+    "order": 29,
+    "features": {
+      "horror-theme": "vampires",
+      "age-group": "under-16"
+    }
+  },
+  "buffy-the-vampire-slayer": {
+    "id": "buffy-the-vampire-slayer",
+    "title": "Buffy the Vampire Slayer",
+    "genre": "horror",
+    "order": 30,
+    "features": {
+      "horror-theme": "vampires",
+      "age-group": "over-16",
+      "content-rating": "sfw",
+      "seen-buffy": "nope"
+    }
+  },
+  "angel": {
+    "id": "angel",
+    "title": "Angel",
+    "genre": "horror",
+    "order": 31,
+    "features": {
+      "horror-theme": "vampires",
+      "age-group": "over-16",
+      "content-rating": "sfw",
+      "seen-buffy": "yep"
+    }
+  },
+  "being-human": {
+    "id": "being-human",
+    "title": "Being Human",
+    "genre": "horror",
+    "order": 32,
+    "features": {
+      "horror-theme": "vampires",
+      "age-group": "over-16",
+      "content-rating": "nsfw",
+      "origin": "uk"
+    }
+  },
+  "true-blood": {
+    "id": "true-blood",
+    "title": "True Blood",
+    "genre": "horror",
+    "order": 33,
+    "features": {
+      "horror-theme": "vampires",
+      "age-group": "over-16",
+      "content-rating": "nsfw",
+      "origin": "usa"
+    }
+  },
+  "charmed": {
+    "id": "charmed",
+    "title": "Charmed",
+    "genre": "horror",
+    "order": 34,
+    "features": {
+      "horror-theme": "neither",
+      "likes-anthologies": "nope"
+    }
+  },
+  "the-twilight-zone": {
+    "id": "the-twilight-zone",
+    "title": "The Twilight Zone",
+    "genre": "horror",
+    "order": 35,
+    "features": {
+      "horror-theme": "neither",
+      "likes-anthologies": "yep",
+      "anthology-style": "psycho"
+    }
+  },
+  "tales-from-the-crypt": {
+    "id": "tales-from-the-crypt",
+    "title": "Tales from the Crypt",
+    "genre": "horror",
+    "order": 36,
+    "features": {
+      "horror-theme": "neither",
+      "likes-anthologies": "yep",
+      "anthology-style": "gory"
+    }
+  },
+  "sanctuary": {
+    "id": "sanctuary",
+    "title": "Sanctuary",
+    "genre": "slipstream",
+    "order": 37,
+    "features": {
+      "slipstream-style": "action",
+      "punk-subgenre": "steampunk"
+    }
+  },
+  "dark-angel": {
+    "id": "dark-angel",
+    "title": "Dark Angel",
+    "genre": "slipstream",
+    "order": 38,
+    "features": {
+      "slipstream-style": "action",
+      "punk-subgenre": "biopunk",
+      "creator-preference": "cameron"
+    }
+  },
+  "dollhouse": {
+    "id": "dollhouse",
+    "title": "Dollhouse",
+    "genre": "slipstream",
+    "order": 39,
+    "features": {
+      "slipstream-style": "action",
+      "punk-subgenre": "biopunk",
+      "creator-preference": "whedon"
+    }
+  },
+  "fringe": {
+    "id": "fringe",
+    "title": "Fringe",
+    "genre": "slipstream",
+    "order": 40,
+    "features": {
+      "slipstream-style": "drama",
+      "seen-x-files": "yep"
+    }
+  },
+  "the-x-files": {
+    "id": "the-x-files",
+    "title": "The X-Files",
+    "genre": "slipstream",
+    "order": 41,
+    "features": {
+      "slipstream-style": "drama",
+      "seen-x-files": "nope"
+    }
+  },
+  "lost": {
+    "id": "lost",
+    "title": "Lost",
+    "genre": "slipstream",
+    "order": 42,
+    "features": {
+      "slipstream-style": "drama",
+      "seen-x-files": "hated-it",
+      "ok-with-letdown": "yep"
+    }
+  },
+  "warehouse-13": {
+    "id": "warehouse-13",
+    "title": "Warehouse 13",
+    "genre": "slipstream",
+    "order": 43,
+    "features": {
+      "slipstream-style": "drama",
+      "seen-x-files": "hated-it",
+      "ok-with-letdown": "nope",
+      "scott-bakula-opinion": "who"
+    }
+  },
+  "quantum-leap": {
+    "id": "quantum-leap",
+    "title": "Quantum Leap",
+    "genre": "slipstream",
+    "order": 44,
+    "features": {
+      "slipstream-style": "drama",
+      "seen-x-files": "hated-it",
+      "ok-with-letdown": "nope",
+      "scott-bakula-opinion": "im-a-fan"
+    }
+  }
+}
