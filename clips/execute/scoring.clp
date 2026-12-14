@@ -1,7 +1,6 @@
-; Plik wygenerowany automatycznie przez tools/generate_clips.py
-; Reguły tworzenia kandydatów i punktowania pojedynczych cech.
-; Każda reguła dopasowuje JEDNĄ cechę, a nie całą ścieżkę drzewa.
+; Reguły punktowania.
 
+; Kandydaci bazowi.
 (defrule base-candidates
    (declare (salience 700))
    (phase (name start))
@@ -10,6 +9,7 @@
    =>
    (assert (candidate (id ?id) (score 0) (order ?o))))
 
+; Dopasowanie cechy: age-group=over-16.
 (defrule score-age-group-over-16
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -20,6 +20,7 @@
    (assert (score-applied (id ?id) (aspect age-group)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: age-group=under-16.
 (defrule score-age-group-under-16
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -30,6 +31,7 @@
    (assert (score-applied (id ?id) (aspect age-group)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: alien-attitude=friends.
 (defrule score-alien-attitude-friends
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -40,6 +42,7 @@
    (assert (score-applied (id ?id) (aspect alien-attitude)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: alien-attitude=invaders.
 (defrule score-alien-attitude-invaders
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -50,6 +53,7 @@
    (assert (score-applied (id ?id) (aspect alien-attitude)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: anthology-style=gory.
 (defrule score-anthology-style-gory
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -60,6 +64,7 @@
    (assert (score-applied (id ?id) (aspect anthology-style)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: anthology-style=psycho.
 (defrule score-anthology-style-psycho
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -70,6 +75,7 @@
    (assert (score-applied (id ?id) (aspect anthology-style)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: character-preference=dudes.
 (defrule score-character-preference-dudes
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -80,6 +86,7 @@
    (assert (score-applied (id ?id) (aspect character-preference)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: character-preference=ladies.
 (defrule score-character-preference-ladies
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -90,6 +97,7 @@
    (assert (score-applied (id ?id) (aspect character-preference)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: content-rating=nsfw.
 (defrule score-content-rating-nsfw
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -100,6 +108,7 @@
    (assert (score-applied (id ?id) (aspect content-rating)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: content-rating=sfw.
 (defrule score-content-rating-sfw
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -110,6 +119,7 @@
    (assert (score-applied (id ?id) (aspect content-rating)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: creator-preference=cameron.
 (defrule score-creator-preference-cameron
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -120,6 +130,7 @@
    (assert (score-applied (id ?id) (aspect creator-preference)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: creator-preference=whedon.
 (defrule score-creator-preference-whedon
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -130,6 +141,7 @@
    (assert (score-applied (id ?id) (aspect creator-preference)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: era=classic.
 (defrule score-era-classic
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -140,6 +152,7 @@
    (assert (score-applied (id ?id) (aspect era)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: era=modern.
 (defrule score-era-modern
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -150,6 +163,7 @@
    (assert (score-applied (id ?id) (aspect era)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: fantasy-setting=period.
 (defrule score-fantasy-setting-period
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -160,6 +174,7 @@
    (assert (score-applied (id ?id) (aspect fantasy-setting)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: fantasy-setting=urban.
 (defrule score-fantasy-setting-urban
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -170,6 +185,7 @@
    (assert (score-applied (id ?id) (aspect fantasy-setting)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: format=live.
 (defrule score-format-live
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -180,6 +196,7 @@
    (assert (score-applied (id ?id) (aspect format)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: format=toons.
 (defrule score-format-toons
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -190,6 +207,7 @@
    (assert (score-applied (id ?id) (aspect format)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: has-gameboy=nope.
 (defrule score-has-gameboy-nope
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -200,6 +218,7 @@
    (assert (score-applied (id ?id) (aspect has-gameboy)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: has-gameboy=yep.
 (defrule score-has-gameboy-yep
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -210,6 +229,7 @@
    (assert (score-applied (id ?id) (aspect has-gameboy)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: horror-theme=neither.
 (defrule score-horror-theme-neither
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -220,6 +240,7 @@
    (assert (score-applied (id ?id) (aspect horror-theme)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: horror-theme=vampires.
 (defrule score-horror-theme-vampires
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -230,6 +251,7 @@
    (assert (score-applied (id ?id) (aspect horror-theme)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: horror-theme=zombies.
 (defrule score-horror-theme-zombies
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -240,6 +262,7 @@
    (assert (score-applied (id ?id) (aspect horror-theme)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: is-comedy=nope.
 (defrule score-is-comedy-nope
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -250,6 +273,7 @@
    (assert (score-applied (id ?id) (aspect is-comedy)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: is-comedy=yep.
 (defrule score-is-comedy-yep
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -260,6 +284,7 @@
    (assert (score-applied (id ?id) (aspect is-comedy)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: is-trekkie=nope.
 (defrule score-is-trekkie-nope
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -270,6 +295,7 @@
    (assert (score-applied (id ?id) (aspect is-trekkie)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: is-trekkie=seen-all.
 (defrule score-is-trekkie-seen-all
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -280,6 +306,7 @@
    (assert (score-applied (id ?id) (aspect is-trekkie)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: is-trekkie=yep.
 (defrule score-is-trekkie-yep
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -290,6 +317,7 @@
    (assert (score-applied (id ?id) (aspect is-trekkie)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: likes-anthologies=nope.
 (defrule score-likes-anthologies-nope
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -300,6 +328,7 @@
    (assert (score-applied (id ?id) (aspect likes-anthologies)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: likes-anthologies=yep.
 (defrule score-likes-anthologies-yep
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -310,6 +339,7 @@
    (assert (score-applied (id ?id) (aspect likes-anthologies)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: likes-gateways=nope.
 (defrule score-likes-gateways-nope
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -320,6 +350,7 @@
    (assert (score-applied (id ?id) (aspect likes-gateways)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: likes-gateways=yep.
 (defrule score-likes-gateways-yep
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -330,6 +361,7 @@
    (assert (score-applied (id ?id) (aspect likes-gateways)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: likes-mythology=nope.
 (defrule score-likes-mythology-nope
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -340,6 +372,7 @@
    (assert (score-applied (id ?id) (aspect likes-mythology)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: likes-mythology=yep.
 (defrule score-likes-mythology-yep
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -350,6 +383,7 @@
    (assert (score-applied (id ?id) (aspect likes-mythology)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: likes-nudity=nope.
 (defrule score-likes-nudity-nope
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -360,6 +394,7 @@
    (assert (score-applied (id ?id) (aspect likes-nudity)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: likes-nudity=yep.
 (defrule score-likes-nudity-yep
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -370,6 +405,7 @@
    (assert (score-applied (id ?id) (aspect likes-nudity)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: likes-superheroes=nope.
 (defrule score-likes-superheroes-nope
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -380,6 +416,7 @@
    (assert (score-applied (id ?id) (aspect likes-superheroes)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: likes-superheroes=yep.
 (defrule score-likes-superheroes-yep
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -390,6 +427,7 @@
    (assert (score-applied (id ?id) (aspect likes-superheroes)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: likes-westerns=nope.
 (defrule score-likes-westerns-nope
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -400,6 +438,7 @@
    (assert (score-applied (id ?id) (aspect likes-westerns)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: likes-westerns=yep.
 (defrule score-likes-westerns-yep
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -410,6 +449,7 @@
    (assert (score-applied (id ?id) (aspect likes-westerns)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: ok-with-letdown=nope.
 (defrule score-ok-with-letdown-nope
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -420,6 +460,7 @@
    (assert (score-applied (id ?id) (aspect ok-with-letdown)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: ok-with-letdown=yep.
 (defrule score-ok-with-letdown-yep
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -430,6 +471,7 @@
    (assert (score-applied (id ?id) (aspect ok-with-letdown)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: origin=uk.
 (defrule score-origin-uk
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -440,6 +482,7 @@
    (assert (score-applied (id ?id) (aspect origin)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: origin=usa.
 (defrule score-origin-usa
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -450,6 +493,7 @@
    (assert (score-applied (id ?id) (aspect origin)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: period-theme=legends.
 (defrule score-period-theme-legends
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -460,6 +504,7 @@
    (assert (score-applied (id ?id) (aspect period-theme)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: period-theme=myths.
 (defrule score-period-theme-myths
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -470,6 +515,7 @@
    (assert (score-applied (id ?id) (aspect period-theme)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: punk-subgenre=biopunk.
 (defrule score-punk-subgenre-biopunk
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -480,6 +526,7 @@
    (assert (score-applied (id ?id) (aspect punk-subgenre)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: punk-subgenre=steampunk.
 (defrule score-punk-subgenre-steampunk
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -490,6 +537,7 @@
    (assert (score-applied (id ?id) (aspect punk-subgenre)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: scifi-setting=home.
 (defrule score-scifi-setting-home
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -500,6 +548,7 @@
    (assert (score-applied (id ?id) (aspect scifi-setting)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: scifi-setting=stars.
 (defrule score-scifi-setting-stars
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -510,6 +559,7 @@
    (assert (score-applied (id ?id) (aspect scifi-setting)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: scott-bakula-opinion=im-a-fan.
 (defrule score-scott-bakula-opinion-im-a-fan
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -520,6 +570,7 @@
    (assert (score-applied (id ?id) (aspect scott-bakula-opinion)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: scott-bakula-opinion=who.
 (defrule score-scott-bakula-opinion-who
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -530,6 +581,7 @@
    (assert (score-applied (id ?id) (aspect scott-bakula-opinion)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: seen-buffy=nope.
 (defrule score-seen-buffy-nope
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -540,6 +592,7 @@
    (assert (score-applied (id ?id) (aspect seen-buffy)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: seen-buffy=yep.
 (defrule score-seen-buffy-yep
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -550,6 +603,7 @@
    (assert (score-applied (id ?id) (aspect seen-buffy)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: seen-x-files=hated-it.
 (defrule score-seen-x-files-hated-it
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -560,6 +614,7 @@
    (assert (score-applied (id ?id) (aspect seen-x-files)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: seen-x-files=nope.
 (defrule score-seen-x-files-nope
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -570,6 +625,7 @@
    (assert (score-applied (id ?id) (aspect seen-x-files)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: seen-x-files=yep.
 (defrule score-seen-x-files-yep
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -580,6 +636,7 @@
    (assert (score-applied (id ?id) (aspect seen-x-files)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: slipstream-style=action.
 (defrule score-slipstream-style-action
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -590,6 +647,7 @@
    (assert (score-applied (id ?id) (aspect slipstream-style)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: slipstream-style=drama.
 (defrule score-slipstream-style-drama
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -600,6 +658,7 @@
    (assert (score-applied (id ?id) (aspect slipstream-style)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: study-field=history.
 (defrule score-study-field-history
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -610,6 +669,7 @@
    (assert (score-applied (id ?id) (aspect study-field)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: study-field=poli-sci.
 (defrule score-study-field-poli-sci
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -620,6 +680,7 @@
    (assert (score-applied (id ?id) (aspect study-field)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: study-field=sociology.
 (defrule score-study-field-sociology
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -630,6 +691,7 @@
    (assert (score-applied (id ?id) (aspect study-field)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: study-field=womens-lib.
 (defrule score-study-field-womens-lib
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -640,6 +702,7 @@
    (assert (score-applied (id ?id) (aspect study-field)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: wil-wheaton=noooo.
 (defrule score-wil-wheaton-noooo
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -650,6 +713,7 @@
    (assert (score-applied (id ?id) (aspect wil-wheaton)))
    (modify ?c (score (+ ?s 10))))
 
+; Dopasowanie cechy: wil-wheaton=woot.
 (defrule score-wil-wheaton-woot
    (declare (salience 800))
    ?c <- (candidate (id ?id) (score ?s))
@@ -660,6 +724,7 @@
    (assert (score-applied (id ?id) (aspect wil-wheaton)))
    (modify ?c (score (+ ?s 10))))
 
+; Kara za niezgodność cechy.
 (defrule score-mismatch
    (declare (salience 790))
    ?c <- (candidate (id ?id) (score ?s))

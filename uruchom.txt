@@ -1,0 +1,58 @@
+URUCHOMIENIE PROJEKTU
+=====================
+
+Wymagania
+---------
+- Windows
+- Python 3.11 lub nowszy z pip
+- biblioteka clipspy (instalowana przez requirements.txt)
+
+Instalacja
+----------
+instaluj.cmd
+lub:
+python -m pip install -r requirements.txt
+
+Uruchomienie aplikacji
+----------------------
+uruchom.cmd
+lub:
+python src\main.py
+
+Baza wiedzy CLIPS znajduje się w clips/data/knowledge.clp oraz
+clips/execute/scoring.clp i clips/execute/questions.clp. Nie wymaga
+generowania przy starcie aplikacji.
+
+Regeneracja bazy wiedzy (opcjonalnie, narzędzie developerskie)
+--------------------------------------------------------------
+python tools\generate_clips.py
+
+Wynik:
+- data/*.json              (dane dla GUI i testów)
+- clips/data/knowledge.clp
+- clips/execute/scoring.clp
+- clips/execute/questions.clp
+
+Ręczne ładowanie w konsoli CLIPS (z katalogu głównego):
+(batch* "clips/execute/main.clp")
+
+Testy
+-----
+testuj.cmd
+lub:
+python -m unittest discover -s tests -v
+
+Struktura
+---------
+- clips/data/    - szablony faktów i baza wiedzy CLIPS
+- clips/execute/ - reguły wnioskowania i skrypt wsadowy CLIPS
+- data/    - źródłowe JSON-y drzew i dane dla GUI/testów
+- src/     - GUI Tkinter i integracja z clipspy
+- tools/   - generator danych i reguł CLIPS (opcjonalny)
+- tests/   - testy automatyczne
+- assets/  - wykres źródłowy i logo
+
+Wnioskowanie
+------------
+Wnioskowanie wykonują wyłącznie reguły CLIPS. Python obsługuje GUI
+i odczyt wyników.

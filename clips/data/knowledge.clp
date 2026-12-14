@@ -1,5 +1,4 @@
-; Plik wygenerowany automatycznie przez tools/generate_clips.py
-; Nie edytuj ręcznie — zmień JSON-y lub generator.
+; Fakty wiedzy.
 
 (deffacts knowledge
    (phase (name start))

@@ -1,15 +1,13 @@
-; Deklaratywne reguły wnioskowania. Bez deffunction, bez pętli, bez if.
+; Reguły wnioskowania.
 
-; ------------------------------------------------------------------
-; 1. Interpretacja odpowiedzi i obsługa dialogu
-; ------------------------------------------------------------------
-
+; Odpowiedź -> preferencja.
 (defrule preference-from-answer
    (declare (salience 1000))
    (answer (attribute ?a) (value ?v))
    =>
    (assert (preference (aspect ?a) (value ?v))))
 
+; Usunięcie pytania po odpowiedzi.
 (defrule clear-ask
    (declare (salience 900))
    ?a <- (ask (qid ?q))
@@ -17,6 +15,7 @@
    =>
    (retract ?a))
 
+; Usunięcie pytania po pominięciu.
 (defrule clear-skip-ask
    (declare (salience 900))
    ?a <- (ask (qid ?q))
@@ -24,11 +23,7 @@
    =>
    (retract ?a))
 
-; ------------------------------------------------------------------
-; 2. Ranking: wybierz kandydata, dla którego nie istnieje lepszy.
-;    Przy remisie decyduje niższy numer porządkowy filmu.
-; ------------------------------------------------------------------
-
+; Wybór najlepszego kandydata.
 (defrule select-best-candidate
    (declare (salience -100))
    (not (result))
@@ -44,10 +39,7 @@
                    (score ?s)
                    (explanation "Najlepsze dopasowanie profilu cech"))))
 
-; ------------------------------------------------------------------
-; 3. Wniosek pośredni: gatunek wynika z wybranego filmu.
-; ------------------------------------------------------------------
-
+; Wniosek o gatunku.
 (defrule infer-result-genre
    (declare (salience -110))
    (result (id ?id))

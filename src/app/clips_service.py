@@ -16,11 +16,11 @@ class ClipsService:
     """Ładuje bazę wiedzy i prowadzi pojedynczą sesję wnioskowania."""
 
     CLIPS_FILES = (
-        "clips/templates.clp",
-        "clips/core.clp",
-        "clips/generated/knowledge.clp",
-        "clips/generated/scoring.clp",
-        "clips/generated/questions.clp",
+        "clips/data/templates.clp",
+        "clips/data/knowledge.clp",
+        "clips/execute/core.clp",
+        "clips/execute/scoring.clp",
+        "clips/execute/questions.clp",
     )
 
     def __init__(self, base_dir: Path | str | None = None) -> None:

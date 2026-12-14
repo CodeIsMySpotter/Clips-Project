@@ -1,6 +1,6 @@
-; Plik wygenerowany automatycznie przez tools/generate_clips.py
-; Reguły wyboru pytań — bez deffunction, bez pętli, bez if.
+; Reguły pytań.
 
+; Pytanie: fantasy-setting.
 (defrule ask-fantasy-setting
    (declare (salience 10))
    (question (qid fantasy-setting) (attribute fantasy-setting))
@@ -22,6 +22,7 @@
    (assert (asked (qid fantasy-setting)))
    (assert (ask (qid fantasy-setting) (priority 10))))
 
+; Pytanie: likes-superheroes.
 (defrule ask-likes-superheroes
    (declare (salience 4))
    (question (qid likes-superheroes) (attribute likes-superheroes))
@@ -43,6 +44,7 @@
    (assert (asked (qid likes-superheroes)))
    (assert (ask (qid likes-superheroes) (priority 4))))
 
+; Pytanie: likes-mythology.
 (defrule ask-likes-mythology
    (declare (salience 2))
    (question (qid likes-mythology) (attribute likes-mythology))
@@ -64,6 +66,7 @@
    (assert (asked (qid likes-mythology)))
    (assert (ask (qid likes-mythology) (priority 2))))
 
+; Pytanie: format.
 (defrule ask-format
    (declare (salience 8))
    (question (qid format) (attribute format))
@@ -85,6 +88,7 @@
    (assert (asked (qid format)))
    (assert (ask (qid format) (priority 8))))
 
+; Pytanie: period-theme.
 (defrule ask-period-theme
    (declare (salience 6))
    (question (qid period-theme) (attribute period-theme))
@@ -106,6 +110,7 @@
    (assert (asked (qid period-theme)))
    (assert (ask (qid period-theme) (priority 6))))
 
+; Pytanie: character-preference.
 (defrule ask-character-preference
    (declare (salience 2))
    (question (qid character-preference) (attribute character-preference))
@@ -127,6 +132,7 @@
    (assert (asked (qid character-preference)))
    (assert (ask (qid character-preference) (priority 2))))
 
+; Pytanie: likes-nudity.
 (defrule ask-likes-nudity
    (declare (salience 2))
    (question (qid likes-nudity) (attribute likes-nudity))
@@ -148,6 +154,7 @@
    (assert (asked (qid likes-nudity)))
    (assert (ask (qid likes-nudity) (priority 2))))
 
+; Pytanie: has-gameboy.
 (defrule ask-has-gameboy
    (declare (salience 2))
    (question (qid has-gameboy) (attribute has-gameboy))
@@ -169,6 +176,7 @@
    (assert (asked (qid has-gameboy)))
    (assert (ask (qid has-gameboy) (priority 2))))
 
+; Pytanie: likes-anthologies.
 (defrule ask-likes-anthologies
    (declare (salience 20))
    (question (qid likes-anthologies) (attribute likes-anthologies))
@@ -190,6 +198,7 @@
    (assert (asked (qid likes-anthologies)))
    (assert (ask (qid likes-anthologies) (priority 20))))
 
+; Pytanie: scifi-setting.
 (defrule ask-scifi-setting
    (declare (salience 16))
    (question (qid scifi-setting) (attribute scifi-setting))
@@ -211,6 +220,7 @@
    (assert (asked (qid scifi-setting)))
    (assert (ask (qid scifi-setting) (priority 16))))
 
+; Pytanie: alien-attitude.
 (defrule ask-alien-attitude
    (declare (salience 3))
    (question (qid alien-attitude) (attribute alien-attitude))
@@ -232,6 +242,7 @@
    (assert (asked (qid alien-attitude)))
    (assert (ask (qid alien-attitude) (priority 3))))
 
+; Pytanie: is-comedy.
 (defrule ask-is-comedy
    (declare (salience 13))
    (question (qid is-comedy) (attribute is-comedy))
@@ -253,6 +264,7 @@
    (assert (asked (qid is-comedy)))
    (assert (ask (qid is-comedy) (priority 13))))
 
+; Pytanie: origin.
 (defrule ask-origin
    (declare (salience 6))
    (question (qid origin) (attribute origin))
@@ -274,6 +286,7 @@
    (assert (asked (qid origin)))
    (assert (ask (qid origin) (priority 6))))
 
+; Pytanie: is-trekkie.
 (defrule ask-is-trekkie
    (declare (salience 11))
    (question (qid is-trekkie) (attribute is-trekkie))
@@ -295,6 +308,7 @@
    (assert (asked (qid is-trekkie)))
    (assert (ask (qid is-trekkie) (priority 11))))
 
+; Pytanie: wil-wheaton.
 (defrule ask-wil-wheaton
    (declare (salience 5))
    (question (qid wil-wheaton) (attribute wil-wheaton))
@@ -316,6 +330,7 @@
    (assert (asked (qid wil-wheaton)))
    (assert (ask (qid wil-wheaton) (priority 5))))
 
+; Pytanie: study-field.
 (defrule ask-study-field
    (declare (salience 4))
    (question (qid study-field) (attribute study-field))
@@ -337,6 +352,7 @@
    (assert (asked (qid study-field)))
    (assert (ask (qid study-field) (priority 4))))
 
+; Pytanie: likes-westerns.
 (defrule ask-likes-westerns
    (declare (salience 5))
    (question (qid likes-westerns) (attribute likes-westerns))
@@ -358,6 +374,7 @@
    (assert (asked (qid likes-westerns)))
    (assert (ask (qid likes-westerns) (priority 5))))
 
+; Pytanie: likes-gateways.
 (defrule ask-likes-gateways
    (declare (salience 4))
    (question (qid likes-gateways) (attribute likes-gateways))
@@ -379,6 +396,7 @@
    (assert (asked (qid likes-gateways)))
    (assert (ask (qid likes-gateways) (priority 4))))
 
+; Pytanie: era.
 (defrule ask-era
    (declare (salience 2))
    (question (qid era) (attribute era))
@@ -400,6 +418,7 @@
    (assert (asked (qid era)))
    (assert (ask (qid era) (priority 2))))
 
+; Pytanie: horror-theme.
 (defrule ask-horror-theme
    (declare (salience 9))
    (question (qid horror-theme) (attribute horror-theme))
@@ -421,6 +440,7 @@
    (assert (asked (qid horror-theme)))
    (assert (ask (qid horror-theme) (priority 9))))
 
+; Pytanie: age-group.
 (defrule ask-age-group
    (declare (salience 5))
    (question (qid age-group) (attribute age-group))
@@ -442,6 +462,7 @@
    (assert (asked (qid age-group)))
    (assert (ask (qid age-group) (priority 5))))
 
+; Pytanie: content-rating.
 (defrule ask-content-rating
    (declare (salience 4))
    (question (qid content-rating) (attribute content-rating))
@@ -463,6 +484,7 @@
    (assert (asked (qid content-rating)))
    (assert (ask (qid content-rating) (priority 4))))
 
+; Pytanie: seen-buffy.
 (defrule ask-seen-buffy
    (declare (salience 2))
    (question (qid seen-buffy) (attribute seen-buffy))
@@ -484,6 +506,7 @@
    (assert (asked (qid seen-buffy)))
    (assert (ask (qid seen-buffy) (priority 2))))
 
+; Pytanie: anthology-style.
 (defrule ask-anthology-style
    (declare (salience 2))
    (question (qid anthology-style) (attribute anthology-style))
@@ -505,6 +528,7 @@
    (assert (asked (qid anthology-style)))
    (assert (ask (qid anthology-style) (priority 2))))
 
+; Pytanie: slipstream-style.
 (defrule ask-slipstream-style
    (declare (salience 8))
    (question (qid slipstream-style) (attribute slipstream-style))
@@ -526,6 +550,7 @@
    (assert (asked (qid slipstream-style)))
    (assert (ask (qid slipstream-style) (priority 8))))
 
+; Pytanie: punk-subgenre.
 (defrule ask-punk-subgenre
    (declare (salience 3))
    (question (qid punk-subgenre) (attribute punk-subgenre))
@@ -547,6 +572,7 @@
    (assert (asked (qid punk-subgenre)))
    (assert (ask (qid punk-subgenre) (priority 3))))
 
+; Pytanie: creator-preference.
 (defrule ask-creator-preference
    (declare (salience 2))
    (question (qid creator-preference) (attribute creator-preference))
@@ -568,6 +594,7 @@
    (assert (asked (qid creator-preference)))
    (assert (ask (qid creator-preference) (priority 2))))
 
+; Pytanie: seen-x-files.
 (defrule ask-seen-x-files
    (declare (salience 5))
    (question (qid seen-x-files) (attribute seen-x-files))
@@ -589,6 +616,7 @@
    (assert (asked (qid seen-x-files)))
    (assert (ask (qid seen-x-files) (priority 5))))
 
+; Pytanie: ok-with-letdown.
 (defrule ask-ok-with-letdown
    (declare (salience 3))
    (question (qid ok-with-letdown) (attribute ok-with-letdown))
@@ -610,6 +638,7 @@
    (assert (asked (qid ok-with-letdown)))
    (assert (ask (qid ok-with-letdown) (priority 3))))
 
+; Pytanie: scott-bakula-opinion.
 (defrule ask-scott-bakula-opinion
    (declare (salience 2))
    (question (qid scott-bakula-opinion) (attribute scott-bakula-opinion))

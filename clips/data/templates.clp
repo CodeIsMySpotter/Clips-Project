@@ -1,4 +1,4 @@
-; Szablony faktów używane przez całą bazę wiedzy.
+; Szablony faktów.
 
 (deftemplate answer
    (slot qid)
@@ -57,9 +57,6 @@
 
 (deftemplate stop
    (slot reason))
-
-(deftemplate phase
-   (slot name))
 
 (deftemplate phase
    (slot name))

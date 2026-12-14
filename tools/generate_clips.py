@@ -1,14 +1,16 @@
-"""Generator bazy wiedzy CLIPS z plików JSON — wersja profilowa.
+"""Generator bazy wiedzy CLIPS z plików JSON.
 
 Wejście:
-    fantasy.json, horror.json, scifi.json, slipstream.json
+    data/fantasy.json, data/horror.json, data/scifi.json, data/slipstream.json
 
 Wyjście:
-    clips/generated/knowledge.clp   # pytania, filmy, cechy filmów
-    clips/generated/scoring.clp     # kandydaci + reguły punktowania cech
     data/questions.json
     data/movies.json
     data/paths.json
+    data/question_catalog.json
+    clips/data/knowledge.clp
+    clips/execute/scoring.clp
+    clips/execute/questions.clp
 
 Uruchomienie:
     python tools/generate_clips.py
@@ -27,15 +29,15 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = Path(__file__).resolve().parents[1]
-GENRES = {
-    "fantasy": ROOT / "fantasy.json",
-    "scifi": ROOT / "scifi.json",
-    "horror": ROOT / "horror.json",
-    "slipstream": ROOT / "slipstream.json",
-}
-
 DATA_DIR = ROOT / "data"
-GENERATED_DIR = ROOT / "clips" / "generated"
+CLIPS_DATA_DIR = ROOT / "clips" / "data"
+CLIPS_EXECUTE_DIR = ROOT / "clips" / "execute"
+GENRES = {
+    "fantasy": DATA_DIR / "fantasy.json",
+    "scifi": DATA_DIR / "scifi.json",
+    "horror": DATA_DIR / "horror.json",
+    "slipstream": DATA_DIR / "slipstream.json",
+}
 
 
 def question_id(genre: str, path_keys: list[str]) -> str:
@@ -186,8 +188,7 @@ class Generator:
     # ------------------------------------------------------------------
     def knowledge_clp(self) -> str:
         lines = [
-            "; Plik wygenerowany automatycznie przez tools/generate_clips.py",
-            "; Nie edytuj ręcznie — zmień JSON-y lub generator.",
+            "; Fakty wiedzy.",
             "",
             "(deffacts knowledge",
             "   (phase (name start))",
@@ -216,13 +217,12 @@ class Generator:
 
     def scoring_clp(self) -> str:
         lines = [
-            "; Plik wygenerowany automatycznie przez tools/generate_clips.py",
-            "; Reguły tworzenia kandydatów i punktowania pojedynczych cech.",
-            "; Każda reguła dopasowuje JEDNĄ cechę, a nie całą ścieżkę drzewa.",
+            "; Reguły punktowania.",
             "",
         ]
 
         # 1. Kandydaci bazowi: wszystkie filmy startują z score 0.
+        lines.append("; Kandydaci bazowi.")
         lines.append(
             "(defrule base-candidates\n"
             "   (declare (salience 700))\n"
@@ -235,6 +235,7 @@ class Generator:
 
         # 2. Punkt dodatni za dopasowanie cechy.
         for (aspect, value), _count in sorted(self.answer_pairs.items()):
+            lines.append(f"; Dopasowanie cechy: {aspect}={value}.")
             lines.append(
                 f"(defrule score-{aspect}-{value}\n"
                 f"   (declare (salience 800))\n"
@@ -249,6 +250,7 @@ class Generator:
 
         # 3. Kara za niezgodność cechy. Kara nie działa, jeśli wartość
         # kandydata jest jedną z wybranych (obsługa wielokrotnego wyboru).
+        lines.append("; Kara za niezgodność cechy.")
         lines.append(
             "(defrule score-mismatch\n"
             "   (declare (salience 790))\n"
@@ -268,8 +270,7 @@ class Generator:
     def questions_clp(self) -> str:
         """Generuje po jednej deklaratywnej regule pytającej na atrybut."""
         lines = [
-            "; Plik wygenerowany automatycznie przez tools/generate_clips.py",
-            "; Reguły wyboru pytań — bez deffunction, bez pętli, bez if.",
+            "; Reguły pytań.",
             "",
         ]
 
@@ -278,6 +279,7 @@ class Generator:
             attribute = q["attribute"]
             priority = q["priority"]
 
+            lines.append(f"; Pytanie: {attribute}.")
             lines.append(
                 f"(defrule ask-{qid}\n"
                 f"   (declare (salience {priority}))\n"
@@ -303,9 +305,8 @@ class Generator:
 
         return "\n".join(lines)
 
-    def write(self) -> None:
+    def write_data(self) -> None:
         DATA_DIR.mkdir(parents=True, exist_ok=True)
-        GENERATED_DIR.mkdir(parents=True, exist_ok=True)
 
         (DATA_DIR / "questions.json").write_text(
             json.dumps(self.questions, ensure_ascii=False, indent=2),
@@ -335,19 +336,28 @@ class Generator:
             encoding="utf-8",
         )
 
-        (GENERATED_DIR / "knowledge.clp").write_text(
+    def write_clips(
+        self,
+        data_dir: Path | None = None,
+        execute_dir: Path | None = None,
+    ) -> None:
+        data_dir = data_dir or CLIPS_DATA_DIR
+        execute_dir = execute_dir or CLIPS_EXECUTE_DIR
+        data_dir.mkdir(parents=True, exist_ok=True)
+        execute_dir.mkdir(parents=True, exist_ok=True)
+        (data_dir / "knowledge.clp").write_text(
             self.knowledge_clp(), encoding="utf-8"
         )
-        (GENERATED_DIR / "scoring.clp").write_text(
+        (execute_dir / "scoring.clp").write_text(
             self.scoring_clp(), encoding="utf-8"
         )
-        (GENERATED_DIR / "questions.clp").write_text(
+        (execute_dir / "questions.clp").write_text(
             self.questions_clp(), encoding="utf-8"
         )
 
-        # Usuń pliki z poprzedniej wersji (drzewo 1:1).
-        for legacy in ("preferences.clp", "candidates.clp"):
-            (GENERATED_DIR / legacy).unlink(missing_ok=True)
+    def write(self) -> None:
+        self.write_data()
+        self.write_clips()
 
 
 def main() -> None:
@@ -360,7 +370,7 @@ def main() -> None:
     print(f"Filmy:                {len(generator.movies)}")
     print(f"Cechy filmów:         {len(generator.movie_features)}")
     print(f"Unikalne pary cech:   {len(generator.answer_pairs)}")
-    print(f"Reguły kandydatów:    1")
+    print("Reguły kandydatów:    1")
     print(f"Reguły punktowania:   {len(generator.answer_pairs) + 1}")
     print(f"Reguły pytań:         {len(generator.question_facts)}")
     print(f"Ścieżki:              {len(generator.paths)}")
@@ -368,7 +378,7 @@ def main() -> None:
         "Reguły łącznie:      ",
         1 + len(generator.answer_pairs) + 1 + len(generator.question_facts) + 5,
     )
-    print("Pliki: data/*.json, clips/generated/*.clp")
+    print("Pliki: data/*.json, clips/data/knowledge.clp, clips/execute/scoring.clp, clips/execute/questions.clp")
 
 
 if __name__ == "__main__":
